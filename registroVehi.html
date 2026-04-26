@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Registro de Vehículos - EXAMEN</title>
+    <link rel="stylesheet" href="style.css"> </head>
+<body>
+    <h1>Gestión de Vehículos</h1>
+
+    <section>
+        <h3>Registra un nuevo vehículo</h3>
+        <form id="formulario-vehiculo">
+            <input type="text" id="marca" placeholder="Marca" required>
+            <input type="text" id="modelo" placeholder="Modelo" required>
+            <input type="number" id="año" placeholder="Año" required>
+            
+            <select id="tipo-vehiculo">
+                <option value="auto">Auto</option>
+                <option value="moto">Motocicleta</option>
+            </select>
+
+            <input type="text" id="extra" placeholder="Núm. Puertas / Cilindrada" required>
+            
+            <button type="submit">Guardar Vehículo</button>
+        </form>
+    </section>
+    <br>
+    <hr>
+
+    <section>
+        <h2>Lista de Vehículos</h2>
+        <table border="2" id="tabla-vehiculos">
+            <thead>
+                <tr>
+                    <th>Tipo</th>
+                    <th>Marca</th>
+                    <th>Modelo</th>
+                    <th>Año</th>
+                    <th>Especificación</th>
+                </tr>
+            </thead>
+            <tbody>
+                </tbody>
+        </table>
+        <br>
+        <button id="limpiar-storage">Borrar Todo</button>
+    </section>
+
+    <script src="app.js"></script>
+</body>
+</html>
